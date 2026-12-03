@@ -61,7 +61,7 @@ footer {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 850px;
 }
 
 .project-item img {
@@ -155,7 +155,7 @@ footer {
 }
 
 .gallery-item {
-  overflow: hidden;
+  overflow: visible; // changed from hidden so multi-line titles aren't clipped
   text-align: center;
   transition: transform 0.3s ease;
   height: auto;
@@ -165,13 +165,13 @@ footer {
 
 .gallery-item img {
   width: 100%;
-  height: 85%;
+  aspect-ratio: 1 / 1; // replaces height: 85% to keep square thumbnails without clipping text below
+  height: auto;
   display: block;
   object-fit: cover;
   object-position: center;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-
 }
 
 .gallery-item p {
