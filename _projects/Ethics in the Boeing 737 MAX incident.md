@@ -1,12 +1,12 @@
 ---
 layout: project
-title: Ethics in the Boeing 737 MAX incident
+title: Engineering Ethics and Institutional Failure
 technologies: []
+description: Ethics in Engineering Analysis of the Boeing 737 MAX Incident
 image: /assets/images/boeing737max.png
 ---
 
 <div align="center">
-  <h1>Engineering Ethics and Institutional Failure</h1>
   <p><em>An Analysis of the Boeing 737 MAX Disasters</em></p>
 </div>
 
