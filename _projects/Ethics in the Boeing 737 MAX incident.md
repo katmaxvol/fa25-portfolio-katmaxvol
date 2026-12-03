@@ -1,7 +1,6 @@
 ---
 layout: project
 title: Engineering Ethics and Institutional Failure
-technologies: []
 description: Ethics in Engineering Analysis of the Boeing 737 MAX Incident
 image: /assets/images/boeing737max.png
 ---
