@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Aircraft Pitch Controller
-description: MAE 3260
+description: MAE 3260 Final Assignment
 technologies: [MATLAB, Simulink]
 image: /assets/images/aircraft_pitch_control_thumbnail.png
 ---
