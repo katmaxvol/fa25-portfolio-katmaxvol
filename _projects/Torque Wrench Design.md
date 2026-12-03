@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Torque Wrench Design 
-description: MATLAB, CAD, & ANSYS Project
+description: MATLAB, CAD, & ANSYS Final Project for MAE 3270
 technologies: [Autodesk Fusion, ANSYS, MATLAB]
 image: /assets/images/TW n stress postmesh.png
 ---
