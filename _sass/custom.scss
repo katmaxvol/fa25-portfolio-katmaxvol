@@ -180,6 +180,12 @@ footer {
   color: $text-color;
 }
 
+.gallery-item p.project-description {
+  margin-top: -6px;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
 .gallery-item a {
   text-decoration: none;
 }
