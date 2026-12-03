@@ -10,7 +10,10 @@ permalink: /projects/
       <div class="gallery-item">
         <a href="{{ project.url | relative_url }}">
           <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
-          <p>{{ project.title}}</p>
+          <p>{{ project.title }}</p>
+          {% if project.description %}
+            <p class="project-description">{{ project.description }}</p>
+          {% endif %}
         </a>
       </div>
     {% endfor %}
