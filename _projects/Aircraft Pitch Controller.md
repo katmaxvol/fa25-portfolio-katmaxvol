@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Aircraft Pitch Controller
-year: junior fall
+sem: junior fall
 course: MAE 3260
 description: MAE 3260 Final Assignment
 technologies: [MATLAB, Simulink]
