@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Finance Assignments & Projects Repository
-sem: senior fall
+semester: senior fall
 course: HADM 2250
 description: I took some finance classes and built some spreadsheets about them :)
 technologies: [Excel, PIXL Simulations]
