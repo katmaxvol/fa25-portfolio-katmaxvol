@@ -2,7 +2,7 @@
 layout: project
 title: Semisubmersible Design Analysis
 sem: junior spring
-course: DTU 41104
+course: DTU 41418
 description: Modeling of Structural Stability of a Semisubmersible in Varied Sea States for DTU's Marine Engineering Class
 technologies: [MATLAB, Python]
 image: /assets/images/semisub.png
