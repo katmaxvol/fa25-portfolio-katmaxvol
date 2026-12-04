@@ -326,8 +326,7 @@ footer {
   }
 
   .card-body {
-    flex-grow: 1;
-    background: rgba(255, 255, 255, 0.75);
+    background: rgba(255, 255, 255, 0.8);
     border: 1px solid rgba(58, 63, 88, 0.12);
     border-radius: 6px;
     padding: 10px;
@@ -362,37 +361,60 @@ footer {
   }
 }
 
-/* Semester Edition Color Themes */
-.gallery-item.trading-card[data-semester="junior-fall"] {
-  border-color: #3a5a78;
-  background: linear-gradient(145deg, #ffffff 0%, #eaf1f8 100%);
-  .card-title, .card-type-line, .stat-pill { color: #2b445c; }
-  .card-badge { background: #3a5a78; }
-  .card-type-line { background: rgba(58, 90, 120, 0.1); border-left-color: #3a5a78; }
+/* Junior Fall (Fall 2025) — Electric Cobalt Blue */
+.gallery-item.trading-card.junior-fall {
+  border-color: #2563eb !important;
+  background: linear-gradient(145deg, #ffffff 0%, #dbeafe 100%) !important;
+
+  .card-title, .card-type-line, .stat-pill { color: #1e40af !important; }
+  .card-badge { background: #2563eb !important; }
+  .card-type-line {
+    background: rgba(37, 99, 235, 0.14) !important;
+    border-left-color: #2563eb !important;
+  }
+  .card-body { border-color: rgba(37, 99, 235, 0.25) !important; }
 }
 
-.gallery-item.trading-card[data-semester="junior-spring"] {
-  border-color: #2c6e6a;
-  background: linear-gradient(145deg, #ffffff 0%, #e7f4f3 100%);
-  .card-title, .card-type-line, .stat-pill { color: #1f524f; }
-  .card-badge { background: #2c6e6a; }
-  .card-type-line { background: rgba(44, 110, 106, 0.1); border-left-color: #2c6e6a; }
+/* Junior Spring (Spring 2026) — Emerald / Teal */
+.gallery-item.trading-card.junior-spring {
+  border-color: #0d9488 !important;
+  background: linear-gradient(145deg, #ffffff 0%, #ccfbf1 100%) !important;
+
+  .card-title, .card-type-line, .stat-pill { color: #115e59 !important; }
+  .card-badge { background: #0d9488 !important; }
+  .card-type-line {
+    background: rgba(13, 148, 136, 0.14) !important;
+    border-left-color: #0d9488 !important;
+  }
+  .card-body { border-color: rgba(13, 148, 136, 0.25) !important; }
 }
 
-.gallery-item.trading-card[data-semester="senior-fall"] {
-  border-color: #8c2d38;
-  background: linear-gradient(145deg, #ffffff 0%, #f9eff0 100%);
-  .card-title, .card-type-line, .stat-pill { color: #6e2029; }
-  .card-badge { background: #8c2d38; }
-  .card-type-line { background: rgba(140, 45, 56, 0.1); border-left-color: #8c2d38; }
+/* Senior Fall (Fall 2026) — Vibrant Cornell Crimson */
+.gallery-item.trading-card.senior-fall {
+  border-color: #dc2626 !important;
+  background: linear-gradient(145deg, #ffffff 0%, #fee2e2 100%) !important;
+
+  .card-title, .card-type-line, .stat-pill { color: #991b1b !important; }
+  .card-badge { background: #dc2626 !important; }
+  .card-type-line {
+    background: rgba(220, 38, 38, 0.14) !important;
+    border-left-color: #dc2626 !important;
+  }
+  .card-body { border-color: rgba(220, 38, 38, 0.25) !important; }
 }
 
-.gallery-item.trading-card[data-semester="senior-spring"] {
-  border-color: #9a6b26;
-  background: linear-gradient(145deg, #ffffff 0%, #fbf5ea 100%);
-  .card-title, .card-type-line, .stat-pill { color: #755019; }
-  .card-badge { background: #9a6b26; }
-  .card-type-line { background: rgba(154, 107, 38, 0.12); border-left-color: #9a6b26; }
+/* Senior Spring (Spring 2027) — Warm Amber / Gold */
+.gallery-item.trading-card.senior-spring {
+  border-color: #d97706 !important;
+  background: linear-gradient(145deg, #ffffff 0%, #fef3c7 100%) !important;
+
+  .card-title, .card-type-line, .stat-pill { color: #92400e !important; }
+  .card-badge { background: #d97706 !important; }
+  .card-type-line {
+    background: rgba(217, 119, 6, 0.15) !important;
+    border-left-color: #d97706 !important;
+  }
+  .card-body { border-color: rgba(217, 119, 6, 0.28) !important; }
 }
 
 .project-image {
