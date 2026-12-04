@@ -7,8 +7,10 @@ permalink: /projects/
 <div class="gallery-container">
   <div class="project-gallery">
     {% for project in site.projects %}
-      <div class="gallery-item trading-card" data-year="{{ project.year | downcase }}">
+      {% assign sem = project.sem | downcase | strip %}
+      <div class="gallery-item trading-card" data-semester="{{ sem }}">
         <a href="{{ project.url | relative_url }}">
+          
           <!-- Top Card Header -->
           <div class="card-header">
             <span class="card-title">{{ project.title }}</span>
@@ -16,26 +18,30 @@ permalink: /projects/
               <span class="card-badge">{{ project.course }}</span>
             {% endif %}
           </div>
+
           <!-- Framed Artwork -->
           <div class="card-art">
             <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
           </div>
-          <!-- Academic Year Edition Strip -->
-          {% if project.sem == "junior fall" %}
-            <div class="card-type-line">Junior Year, Fall 2025</div>
-          {% elsif project.sem == "junior spring" %}
-            <div class="card-type-line">Junior Year, Spring 2026</div>
-          {% elsif project.sem == "senior fall" %}
-            <div class="card-type-line">Senior Year, Fall 2026</div>
-          {% elsif project.sem == "senior spring" %}
-            <div class="card-type-line">Senior Year, Spring 2027</div>
+
+          <!-- Semester Edition Strip -->
+          {% if sem == "junior-fall" %}
+            <div class="card-type-line">Junior Fall • Fall 2025</div>
+          {% elsif sem == "junior-spring" %}
+            <div class="card-type-line">Junior Spring • Spring 2026</div>
+          {% elsif sem == "senior-fall" %}
+            <div class="card-type-line">Senior Fall • Fall 2026</div>
+          {% elsif sem == "senior-spring" %}
+            <div class="card-type-line">Senior Spring • Spring 2027</div>
           {% endif %}
+
           <!-- Flavor / Description Box -->
           <div class="card-body">
             {% if project.description %}
               <p class="project-description">{{ project.description }}</p>
             {% endif %}
           </div>
+
           <!-- Bottom Stats / Skills Row -->
           {% if project.skills %}
             <div class="card-footer">
@@ -44,6 +50,7 @@ permalink: /projects/
               {% endfor %}
             </div>
           {% endif %}
+
         </a>
       </div>
     {% endfor %}
