@@ -3,9 +3,9 @@ layout: project
 title: Techno-Economic Analysis of Methanol, Ammonia, DMC Production for Long-Distance Shipping
 sem: junior spring
 course: DTU 41418
-description: Green Fuels & Power-to-x analysis of three green fuel production path ways for shipping from Guangdong to Copenhagen.
+description: Looking into the energetic & economic possibilities for three green fuel production pathways for shipping from Qingdao to Copenhagen.
 technologies: [Aspen Plus V14, MATLAB]
-image: /assets/images/FMD_Thumbnail.png
+image: /assets/images/gfmap.png
 ---
 
 project contents here
