@@ -7,7 +7,7 @@ permalink: /projects/
 <div class="gallery-container">
   <div class="project-gallery">
     {% for project in site.projects %}
-      {% assign sem = project.semester | downcase | strip %}
+      {% assign sem = project.semester | downcase | strip | replace: " ", "-" %}
       <div class="gallery-item trading-card {{ sem }}" data-semester="{{ sem }}">
         <a href="{{ project.url | relative_url }}">
           
@@ -25,13 +25,13 @@ permalink: /projects/
           </div>
 
           <!-- Semester Edition Strip -->
-          {% if sem == "junior fall" %}
+          {% if sem == "junior-fall" %}
             <div class="card-type-line">Junior Fall • Fall 2025</div>
-          {% elsif sem == "junior spring" %}
+          {% elsif sem == "junior-spring" %}
             <div class="card-type-line">Junior Spring • Spring 2026</div>
-          {% elsif sem == "senior fall" %}
+          {% elsif sem == "senior-fall" %}
             <div class="card-type-line">Senior Fall • Fall 2026</div>
-          {% elsif sem == "senior spring" %}
+          {% elsif sem == "senior-spring" %}
             <div class="card-type-line">Senior Spring • Spring 2027</div>
           {% endif %}
 
@@ -43,7 +43,7 @@ permalink: /projects/
           </div>
 
           <!-- Bottom Stats / Skills Row -->
-         {% if project.technologies %}
+          {% if project.technologies %}
             <div class="card-footer">
               {% for tech in project.technologies %}
                 <span class="stat-pill">{{ tech }}</span>
