@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Fluid Mechanical Dissection
-sem: junior fall
+semester: junior fall
 course: MAE 3230
 description: I dissected a leafblower!
 technologies: [Fluid Mechanics, Elbow Grease]
