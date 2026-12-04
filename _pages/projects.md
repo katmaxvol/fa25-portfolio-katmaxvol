@@ -8,7 +8,7 @@ permalink: /projects/
   <div class="project-gallery">
     {% for project in site.projects %}
       {% assign sem = project.semester | downcase | strip %}
-      <div class="gallery-item trading-card" data-semester="{{ sem }}">
+      <div class="gallery-item trading-card {{ sem }}" data-semester="{{ sem }}">
         <a href="{{ project.url | relative_url }}">
           
           <!-- Top Card Header -->
