@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Engineering Ethics and Institutional Failure
-sem: senior fall
+semester: senior fall
 course: MAE 4300
 description: Ethics in Engineering Analysis of the Boeing 737 MAX Incident
 image: /assets/images/boeing737max.png
