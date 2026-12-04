@@ -7,7 +7,7 @@ permalink: /projects/
 <div class="gallery-container">
   <div class="project-gallery">
     {% for project in site.projects %}
-      {% assign sem = project.sem | downcase | strip %}
+      {% assign sem = project.semester | downcase | strip %}
       <div class="gallery-item trading-card" data-semester="{{ sem }}">
         <a href="{{ project.url | relative_url }}">
           
