@@ -1,6 +1,8 @@
 ---
 layout: project
 title: Fluid Mechanical Dissection
+sem: junior fall
+course: MAE 3270
 description: I dissected a leafblower!
 technologies: [Fluid Mechanics, Elbow Grease]
 image: /assets/images/FMD_Thumbnail.png
