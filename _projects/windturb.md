@@ -4,7 +4,7 @@ title: Wind Turbine Blade Design
 semester: senior fall
 course: MAE 4300
 description: Design Project for MAE 4300, designing a 6" turbine blade for a 3-blade turbine in a wind tunnel
-technologies: [Python, 3D Printing, Elbow Grease]
+technologies: [Python, 3D Printing, AutoCAD Fusion, BEM Theory]
 image: /assets/images/turb.png
 ---
 ## Project Overview
