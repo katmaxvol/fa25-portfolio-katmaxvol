@@ -7,54 +7,31 @@ description: Design Project for MAE 4300, designing a 6" turbine blade for a 3-b
 technologies: [Python, 3D Printing, Elbow Grease]
 image: /assets/images/turb.png
 ---
+## Project Overview
+For my senior Fluid Mechanics and Heat Transfer Laboratory (**MAE 4272**) capstone project, our four-person team designed, modeled, 3D-printed, and wind-tunnel tested a custom three-bladed horizontal-axis wind turbine (HAWT) rotor[cite: 35]. Our goal was to maximize mechanical shaft power extraction across a prescribed Weibull wind speed distribution ($k = 5$, $c = 5\text{ m/s}$)—targeting the peak energy-contributing wind speed of **$5.35\text{ m/s}$**—while adhering to strict geometric, material, and facility safety limits: a $6.0\text{ in}$ maximum blade span ($0.18\text{ m}$ tip radius), under $2.0\text{ in}$ of downstream axial overhang, SLA Accura 25 flexural stress well below $55\text{ MPa}$, and rotational speeds safely below the $3000\text{ RPM}$ ceiling[cite: 35, 36].
 
-## Overview & Design Iteration
-
-For my senior Fluid Mechanics and Heat Transfer Laboratory (**MAE 4272**) capstone design project, my team designed, modeled, 3D-printed, and experimentally tested a custom three-bladed horizontal-axis wind turbine rotor constrained to a **3000 RPM** structural limit. Using a MATLAB-based Blade Element Momentum (BEM) optimization script paired with CAD modeling, we developed spanwise chord and twist distributions to maximize aerodynamic power extraction across low-to-moderate tunnel wind speeds.
-
-After an initial prototype proved overly drag-dominated (our *"Drag Machine"*), we diagnosed its aerodynamic losses and executed three targeted geometric redesigns:
-
-* **Trailing-Edge Refinement:** Thinned the trailing edge to minimize wake drag.
-* **Root Pitch Optimization:** Increased the root pitch angle to prevent root stall and improve startup torque.
-* **Planform Expansion:** Expanded the blade planform surface area to increase lift generation.
-
-<!-- Replace paths below with your actual portfolio image paths -->
-<figure>
-  <img src="/assets/images/wind-turbine/initial-vs-final-cad.png" alt="Comparison of initial and final wind turbine blade CAD models">
-  <figcaption><strong>Figure 1:</strong> Evolution from the initial drag-dominated prototype (left) to the optimized, twisted, and tapered final rotor geometry (right).</figcaption>
-</figure>
-
----
-
-## Experimental Testing & Performance Results
-
-We evaluated the final rotor in a subsonic wind tunnel across mean flow speeds from **3.9 m/s to 5.6 m/s**, sweeping magnetic brake torque from unloaded free-spin down to aerodynamic stall while logging Pitot-static velocity, rotation rate, and shaft torque. 
-
-The redesigned blades remained structurally intact across all runs (peaking at **2379 RPM** free-spin) and achieved a maximum shaft power of **1.57 W at 5.6 m/s (1279 RPM)** and **0.99 W at 5.1 m/s (1187 RPM)**. At ~5 m/s, our custom rotor outperformed a benchmark tapered, twisted, and cambered reference blade from an earlier lab by **2.4× (+144%)**, and even exceeded the benchmark's peak power when tested at a lower **4.6 m/s** wind speed.
+## Design Process & Iteration
+Using a MATLAB Blade Element Momentum (BEM) optimization script paired with 2D NACA 4412 XFOIL airfoil polars and 3D CAD lofting, we generated spanwise chord and twist distributions aggressively tapered toward the tip to minimize root bending stress during high-speed runaway[cite: 35, 37]. Our initial prototype (nicknamed the *"Drag Machine"*) failed to spin even above $8\text{ m/s}$ due to wake drag and flat root angles[cite: 37]. Diagnosing these losses led to three targeted geometric revisions: thinning the trailing edge to cut profile drag, increasing the root pitch angle to prevent root stall and improve startup torque, and expanding the blade planform area to increase lift[cite: 35, 37]. Structural analysis confirmed a peak bending stress of **$3.22\text{ MPa}$** under a $10\text{ m/s}$ runaway gust (factor of safety $= 17.1$)[cite: 36, 38].
 
 <figure>
-  <img src="/assets/images/wind-turbine/blade7-comparison.png" alt="Power curve comparison between our final blade and Lab 4 Blade 7">
-  <figcaption><strong>Figure 2:</strong> Experimental shaft power vs. rotation rate comparing our final rotor against the Lab 4 reference rotor (Blade 7) at ~5 m/s.</figcaption>
+  <img src="/assets/images/initial-vs-final-cad.png" alt="Side-by-side CAD comparison of initial Drag Machine and final Team 173 wind turbine blade">
+  <figcaption><strong>Figure 1:</strong> Evolution from our initial drag-dominated prototype (left) to the optimized, aggressively tapered final Team 173 rotor (right).</figcaption>
 </figure>
 
----
+## Testing Summary & Key Results
+We evaluated the final rotor in the "Big Blue" subsonic wind tunnel across mean freestream velocities from **$3.91\text{ m/s}$ to $5.58\text{ m/s}$**, sweeping a magnetic-particle brake monotonically upward from free-spin to aerodynamic stall while logging Pitot-static velocity, shaft RPM, and torque[cite: 35, 39]. The blades ran safely up to **$2379\text{ RPM}$** without structural issues and reached a peak power of **$1.57\text{ W}$ at $5.58\text{ m/s}$ ($1279\text{ RPM}$)**—yielding a Weibull-weighted expected power of $0.70\text{ W}$ and outperforming a benchmark reference rotor (Lab 4 Blade 7) by **$2.5\times$** at $\sim 5\text{ m/s}$[cite: 35]. Normalizing the data into dimensionless $C_p$–$\lambda$ curves showed peak efficiency ($C_{p,\max} = 0.152$) at $\lambda \approx 4.3\text{–}4.8$ compared to our idealized BEM target ($\lambda = 7$), highlighting how bearing friction, 3D tip losses, and low-RPM stall affect small-scale rotors[cite: 35, 41].
 
-## Engineering Analysis & Key Takeaways
+<figure>
+  <img src="/assets/images/power-curves-and-blade7.png" alt="Experimental power curves across wind speeds and comparison against Lab 4 Blade 7">
+  <figcaption><strong>Figure 2:</strong> Experimental shaft power vs. rotation rate across tested wind speeds (left) and benchmark comparison against Lab 4 reference Blade 7 (right).</figcaption>
+</figure>
 
-Normalizing the experimental data into dimensionless power coefficient ($C_p$) and tip-speed ratio ($\lambda$) curves revealed that peak aerodynamic efficiency ($C_{p,\text{max}} = 0.152$) occurred consistently at **$\lambda \approx 4.3\text{–}4.8$**, roughly 35% lower than our idealized BEM design target of $\lambda = 7$:
+## My Contribution
+* **[Edit to match your exact role, e.g.]:** I led the **[MATLAB BEM aerodynamic modeling / CAD lofting & structural verification / wind-tunnel testing & Python/MATLAB data analysis]**, developing **[the radial twist/chord optimization and stress calculations / the experimental brake-sweep protocol and dimensionless $C_p$–$\lambda$ performance visualizations]**, and co-authored the final technical report and in-lab presentation.
 
-$$C_p = \frac{P_{\text{shaft}}}{\frac{1}{2}\rho A V^3}, \qquad \lambda = \frac{\omega R}{V}$$
+## Final Technical Report
 
-Through torque–speed diagnostics, we identified two primary drivers behind this shift:
+<iframe src="/assets/4272-Final-Report.pdf" width="100%" height="650px" style="border: 1px solid #ccc; border-radius: 6px;">
+  <p>Your browser does not support embedded PDFs. <a href="/assets/4272-Final-Report.pdf">Download the Final Report (PDF)</a>.</p>
+</iframe>
 
-1. **Bearing Friction:** High static bearing friction delayed self-starting at low wind speeds and reduced net shaft power relative to idealized predictions.
-2. **Low-RPM Stall:** Heavy brake loads pushed local angles of attack past critical limits, causing abrupt flow separation and power drop-offs below 1150 RPM.
-
-This project strengthened my end-to-end engineering workflow—connecting aerodynamic theory, computational blade optimization, rapid CAD/3D-printing iteration, and rigorous experimental data normalization.
-
----
-
-## Project Deliverables
-
-* [In-Lab Presentation Slides (PDF)](/assets/docs/wind-turbine-presentation.pdf)
-* [Final Technical Report (PDF)](/assets/docs/wind-turbine-report.pdf) *(Coming Soon)*
